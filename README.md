@@ -1,29 +1,21 @@
 # buffer-background
 
+[![Emacs 30.1+](https://img.shields.io/badge/GNU%20Emacs-30.1%2B-7F5AB6?logo=gnuemacs&logoColor=white)](https://www.gnu.org/software/emacs/)
+[![Zero Dependencies](https://img.shields.io/badge/dependencies-0-2ea44f)](buffer-background.el)
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-theesfeld-FFDD00?logo=buymeacoffee&logoColor=111111)](https://buymeacoffee.com/theesfeld)
+[![GitHub Sponsors](https://img.shields.io/badge/Sponsor-theesfeld-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/theesfeld)
 
-Display colors as buffer backgrounds in GNU Emacs.
+per-buffer background colors in GNU Emacs, using built-in face remapping so it doesn't mess with text or overlays.
 
-## Overview
+i wrote this so i could tell different buffers apart at a glance — `*scratch*`, `*Warnings*`, org files, TRAMP remote buffers, whatever — without having to stare at the modeline. zero external dependencies; set rules by buffer name, major mode, file extension, or any custom predicate, and tweak opacity so it blends cleanly with your theme.
 
-`buffer-background` is an Emacs package that allows you to display solid colors as backgrounds for your buffers. This focused implementation provides reliable color backgrounds with transparency and automatic assignment to specific buffers based on buffer name, major mode, file extension, or custom predicates. Each buffer can have its own unique background settings.
+## what it does
 
-## Features
-
-- **Zero Dependencies**: Uses only built-in Emacs face remapping
-- **Color Backgrounds**: Solid colors (hex codes or color names) with opacity
-- **Per-Buffer Settings**: Each buffer can have unique background properties
-- **Visual Effects**:
-  - Adjustable opacity/transparency
-  - Proper color blending with default theme
-- **Auto-Assignment**: Automatically apply backgrounds based on:
-  - Buffer name (exact match or regexp)
-  - Major mode
-  - File extension
-  - Custom predicates (e.g., remote files, compilation buffers)
-- **Interactive Commands**: Full set of commands for easy management
-- **Reliable Implementation**: Uses face remapping for proper integration
-- **Customizable**: Comprehensive customization options via `customize-group`
+- solid colors (hex or named colors) blended with your theme via adjustable opacity
+- per-buffer settings using native Emacs face remapping (zero dependencies)
+- automatic assignment by buffer name/regexp, major mode, file extension, or custom predicate (e.g. `file-remote-p`)
+- interactive commands to set, toggle, clear, or tweak opacity on the fly (`customize-group` supported)
 
 ## Installation
 
