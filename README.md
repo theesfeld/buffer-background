@@ -1,5 +1,7 @@
 # buffer-background
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 Display colors as buffer backgrounds in GNU Emacs.
 
 ## Overview
@@ -322,7 +324,9 @@ The package uses **face remapping** (`face-remap-add-relative`) to change the ba
 
 ## License
 
-This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
+`Copyright (c) 2026 TJ Theesfeld <william@theesfeld.net>`
+
+Source-Available under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) (`SPDX-License-Identifier: LicenseRef-MITNC-1.0`, upstream spec: [the-shop/mitnc](https://github.com/the-shop/mitnc)).
 
 ## Contributing
 
